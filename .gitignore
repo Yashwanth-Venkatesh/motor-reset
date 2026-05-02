@@ -1,0 +1,28 @@
+# Secrets & local config
+local.properties
+app/google-services.json
+*.keystore
+*.jks
+keystore.properties
+
+# Claude Code local settings
+.claude/
+CLAUDE.md
+
+# Gradle build outputs
+build/
+app/build/
+.gradle/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin incremental compilation cache
+.kotlin/
+
+# OS
+.DS_Store
+Thumbs.db
